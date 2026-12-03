@@ -1,0 +1,18 @@
+# Large or generated data: keep out of git (regenerate with the notebooks)
+data/*
+!data/README.md
+runs/
+outputs/
+embeddings/
+FinQA/
+*.npy
+*.zip
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*token*
