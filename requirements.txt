@@ -1,0 +1,15 @@
+# Core (CPU notebooks 02, 03, 05, 07)
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+rank_bm25
+
+# Dense retrieval and reranking (notebooks 04, 08; GPU recommended)
+sentence-transformers
+faiss-cpu
+torch
+
+# Generation (notebook 06; NVIDIA GPU). Developed with vLLM 0.34.0 on a Colab T4.
+vllm
