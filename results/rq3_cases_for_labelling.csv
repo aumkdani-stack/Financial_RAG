@@ -1,0 +1,467 @@
+config,question_id,question,gold_exe_ans,gold_answer,gold_program,pred,auto_tag,context,model_output,manual_label,notes
+hybrid@5,AAL/2013/page_18.pdf-4,in 2011 what was the total operating costs in millions,25012.04819,25012,"divide(8304, 33.2%)",8304,other,"[1] year the 2011 of gallons consumed ( in millions ) is 2756 ; the 2011 of average costper gallon is $ 3.01 ; the 2011 of total cost ( in millions ) is $ 8304 ; the 2011 of percent of total operating expenses is 33.2% ( 33.2 % ) ;
+[2] year the 2012 of gallons consumed ( in millions ) is 2723 ; the 2012 of average costper gallon is $ 3.20 ; the 2012 of total cost ( in millions ) is $ 8717 ; the 2012 of percent of total operating expenses is 35.3% ( 35.3 % ) ;
+[3] year the year of gallons consumed ( in millions ) is gallons consumed ( in millions ) ; the year of average costper gallon is average costper gallon ; the year of total cost ( in millions ) is total cost ( in millions ) ; the year of percent of total operating expenses is percent of total operating expenses ;
+[4] year the 2013 of gallons consumed ( in millions ) is 2806 ; the 2013 of average costper gallon is $ 3.09 ; the 2013 of total cost ( in millions ) is $ 8959 ; the 2013 of percent of total operating expenses is 35.3% ( 35.3 % ) ;
+[5] gallons consumed ( in millions ) average cost per gallon total cost ( in millions ) percent of total operating expenses .","The total cost in 2011 was $8304 million.
+
+ANSWER: 8304",,
+hybrid@5,AAL/2014/page_15.pdf-4,what is the ratio of the flight attendants to pilots,1.5679,1.57,"divide(25400, 16200)",1.55,near_miss,"[1] the flight attendants of american is 15900 ; the flight attendants of us airways is 7700 ; the flight attendants of wholly-owned regional carriers is 1800 ; the flight attendants of total is 25400 ;
+[2] the pilots of american is 8600 ; the pilots of us airways is 4400 ; the pilots of wholly-owned regional carriers is 3200 ; the pilots of total is 16200 ;
+[3] the fleet service personnel of american is 8600 ; the fleet service personnel of us airways is 6200 ; the fleet service personnel of wholly-owned regional carriers is 2500 ; the fleet service personnel of total is 17300 ;
+[4] the passenger service personnel of american is 9100 ; the passenger service personnel of us airways is 6100 ; the passenger service personnel of wholly-owned regional carriers is 7300 ; the passenger service personnel of total is 22500 ;
+[5] the maintenance personnel of american is 10800 ; the maintenance personnel of us airways is 3600 ; the maintenance personnel of wholly-owned regional carriers is 1700 ; the maintenance personnel of total is 16100 ;",ANSWER: 1.55,,
+hybrid@5,ABMD/2005/page_29.pdf-3,what is the percentage change in the risk-free rate from 2003 to 2004?,-0.12329,-12.3%,"subtract(2.56, 2.92), divide(#0, 2.92)",-12.04%,near_miss,"[1] the risk-free interest rate of 2003 is 2.92% ( 2.92 % ) ; the risk-free interest rate of 2004 is 2.56% ( 2.56 % ) ; the risk-free interest rate of 2005 is 3.87% ( 3.87 % ) ;
+[2] the of 2003 is 2003 ; the of 2004 is 2004 ; the of 2005 is 2005 ;
+[3] the expected option term in years of 2003 is 5.0 years ; the expected option term in years of 2004 is 5.3 years ; the expected option term in years of 2005 is 7.5 years ;
+[4] the expected dividend yield of 2003 is 2014 ; the expected dividend yield of 2004 is 2014 ; the expected dividend yield of 2005 is 2014 ;
+[5] the assumed stock price volatility of 2003 is 85% ( 85 % ) ; the assumed stock price volatility of 2004 is 86% ( 86 % ) ; the assumed stock price volatility of 2005 is 84% ( 84 % ) ;","2003 risk-free rate: 2.92%
+2004 risk-free rate: 2.56%
+Percentage change: (2.56 - 2.92) / 2.92 * 100 = -12.04%
+
+ANSWER: -12.04%",,
+hybrid@5,ABMD/2008/page_86.pdf-1,"assuming the same level of settlements as in fiscal 2007 , what would be the ending balance at march 31 2008 in millions for unrecognized tax benefits?\\n",112.0,112,"subtract(168, 56)",0.168,other,"[1] a reconciliation of the beginning and ending balance of unrecognized tax benefits , excluding accrued interest recorded at march 31 , 2008 ( in thousands ) is as follows: .
+[2] balance at april 1 2007 the balance at march 31 2008 of $ 224 is $ 168 ;
+[3] the company has recorded a liability for unrecognized tax benefits in other liabilities including accrued interest , of $ 0.2 million at march 31 , 2008 .
+[4] balance at april 1 2007 the reductions for tax positions for closing of the applicable statute of limitations of $ 224 is -56 ( 56 ) ;
+[5] balance at april 1 2007 the balance at april 1 2007 of $ 224 is $ 224 ;","The beginning balance at April 1, 2007, is $224 thousand. The reductions for tax positions for closing of the applicable statute of limitations is $56 thousand. Therefore, the ending balance at March 31, 2008, before considering any settlements would be $224 thousand - $56 thousand = $168 thousand. Assuming the same level of settlements as in fiscal 2007 would not change this balance since no specific settlement amount for fiscal 2007 is provided.
+
+ANSWER: 0.168",,
+hybrid@5,ADI/2019/page_29.pdf-1,how much money did the company pay for the repurchase of shares on non-announced plans or programs?,9015431.44,$ 9015431,"subtract(1564746, 1482914), multiply(110.17, #0)",-1,other,"[1] ( 3 ) shares repurchased pursuant to the stock repurchase program publicly announced on august 12 , 2004 .
+[2] period the total of total number ofshares purchased ( 1 ) is 1564746 ; the total of average price paidper share ( 2 ) is $ 110.17 ; the total of total number of sharespurchased as part ofpublicly announcedplans or programs ( 3 ) is 1482914 ; the total of approximate dollarvalue of shares thatmay yet be purchasedunder the plans or programs is $ 2070927831 ;
+[3] period total number shares purchased ( 1 ) average price paid per share ( 2 ) total number of shares purchased as part of publicly announced plans or programs ( 3 ) approximate dollar value of shares that may yet be purchased under the plans or programs .
+[4] period the period of total number ofshares purchased ( 1 ) is total number ofshares purchased ( 1 ) ; the period of average price paidper share ( 2 ) is average price paidper share ( 2 ) ; the period of total number of sharespurchased as part ofpublicly announcedplans or programs ( 3 ) is total number of sharespurchased as part ofpublicly announcedplans or programs ( 3 ) ; the period of approximate dollarvalue of shares thatmay yet be purchasedunder the plans or programs is approximate dollarvalue of shares thatmay yet be purchasedunder the plans or programs ;
+[5] unless terminated earlier by resolution of our board of directors , the repurchase program will expire when we have repurchased all shares authorized for repurchase under the repurchase program .","The report does not provide specific information on the amount spent on non-announced plans or programs separately. It only mentions the total number of shares purchased as part of publicly announced plans or programs and the total approximate dollar value of shares that may yet be purchased under the plans or programs.
+
+ANSWER: -1",,
+hybrid@5,AES/2001/page_33.pdf-1,what was the difference in the companies high compared to its low sales price for the fourth quarter of 2001?,6.2,6.20,"subtract(17.80, 11.60)",18.85,other,"[1] 2001 first quarter the fourth quarter of high $ 60.15 is 17.80 ; the fourth quarter of low $ 41.30 is 11.60 ; the fourth quarter of 2000 first quarter is fourth quarter ; the fourth quarter of high $ 44.72 is 72.81 ; the fourth quarter of low $ 34.25 is 45.00 ;
+[2] 2001 first quarter the 2001 first quarter of high $ 60.15 is high $ 60.15 ; the 2001 first quarter of low $ 41.30 is low $ 41.30 ; the 2001 first quarter of 2000 first quarter is 2000 first quarter ; the 2001 first quarter of high $ 44.72 is high $ 44.72 ; the 2001 first quarter of low $ 34.25 is low $ 34.25 ;
+[3] 2001 first quarter the third quarter of high $ 60.15 is 44.50 ; the third quarter of low $ 41.30 is 12.00 ; the third quarter of 2000 first quarter is third quarter ; the third quarter of high $ 44.72 is 70.25 ; the third quarter of low $ 34.25 is 45.13 ;
+[4] 2001 first quarter the second quarter of high $ 60.15 is 52.25 ; the second quarter of low $ 41.30 is 39.95 ; the second quarter of 2000 first quarter is second quarter ; the second quarter of high $ 44.72 is 49.63 ; the second quarter of low $ 34.25 is 35.56 ;
+[5] the following tables set forth the high and low sale prices for the common stock as reported by the nyse for the periods indicated .","The high price for the fourth quarter of 2001 is $60.15.
+The low price for the fourth quarter of 2001 is $41.30.
+The difference is calculated as: $60.15 - $41.30 = $18.85.
+
+ANSWER: 18.85",,
+hybrid@5,AES/2001/page_33.pdf-4,what was average of high and low stock prices for the first quarter of 2000?,39.485,39.49,"add(44.72, 34.25), divide(#0, const_2)",50.725,other,"[1] 2001 first quarter the 2001 first quarter of high $ 60.15 is high $ 60.15 ; the 2001 first quarter of low $ 41.30 is low $ 41.30 ; the 2001 first quarter of 2000 first quarter is 2000 first quarter ; the 2001 first quarter of high $ 44.72 is high $ 44.72 ; the 2001 first quarter of low $ 34.25 is low $ 34.25 ;
+[2] 2001 first quarter the second quarter of high $ 60.15 is 52.25 ; the second quarter of low $ 41.30 is 39.95 ; the second quarter of 2000 first quarter is second quarter ; the second quarter of high $ 44.72 is 49.63 ; the second quarter of low $ 34.25 is 35.56 ;
+[3] 2001 first quarter the third quarter of high $ 60.15 is 44.50 ; the third quarter of low $ 41.30 is 12.00 ; the third quarter of 2000 first quarter is third quarter ; the third quarter of high $ 44.72 is 70.25 ; the third quarter of low $ 34.25 is 45.13 ;
+[4] 2001 first quarter the fourth quarter of high $ 60.15 is 17.80 ; the fourth quarter of low $ 41.30 is 11.60 ; the fourth quarter of 2000 first quarter is fourth quarter ; the fourth quarter of high $ 44.72 is 72.81 ; the fourth quarter of low $ 34.25 is 45.00 ;
+[5] the following tables set forth the high and low sale prices for the common stock as reported by the nyse for the periods indicated .","The high price for the 2000 first quarter is 60.15.
+The low price for the 2000 first quarter is 41.30.
+The average of these prices is (60.15 + 41.30) / 2 = 50.725.
+
+ANSWER: 50.725",,
+hybrid@5,AES/2010/page_227.pdf-4,what is the annual interest cost savings by the company redeeming the 8.75% ( 8.75 % ) second priority senior secured notes?,60375000.0,60375000,"multiply(690, const_1000000), multiply(#0, 8.75%)",60.375,scale_error,"[1] recourse debt transactions during 2010 , the company redeemed $ 690 million aggregate principal of its 8.75% ( 8.75 % ) second priority senior secured notes due 2013 ( 201cthe 2013 notes 201d ) .
+[2] the company 2019s obligations under the senior secured credit facility are , subject to certain exceptions , secured by : ( i ) all of the capital stock of domestic subsidiaries owned directly by the company and 65% ( 65 % ) of the capital stock of certain foreign subsidiaries owned directly or indirectly by the company ; and .
+[3] recourse debt covenants and guarantees certain of the company 2019s obligations under the senior secured credit facility are guaranteed by its direct subsidiaries through which the company owns its interests in the aes shady point , aes hawaii , aes warrior run and aes eastern energy businesses .
+[4] the company recognized a pre-tax loss on the redemption of the 2013 notes of $ 15 million for the year ended december 31 , 2010 , which is included in 201cother expense 201d in the accompanying consolidated statement of operations .
+[5] december 31, the december 31, of annual maturities ( in millions ) is annual maturities ( in millions ) ;","To calculate the annual interest cost savings, we need to determine the annual interest payment on the redeemed debt and compare it to the interest rate on the new debt (assuming the new debt has a different interest rate, which is not provided here).
+
+1. The principal amount of the redeemed debt is $690 million.
+2. The interest rate on the redeemed debt is 8.75%.
+
+Annual interest cost savings calculation:
+\[ \text{Annual interest cost savings} = \text{Principal} \times \text{Interest rate} \]
+\[ \text{Annual interest cost savings} = 690 \, \text{million} \times 0.0875 \]
+\[ \text{Annual interest cost savings} = 60.375 \, \text{million} \]
+
+Since the company redeemed the debt, the annual interest cost savings would be the amount of interest it no longer has to pay.
+
+ANSWER: 60.375",,
+hybrid@5,AMAT/2013/page_37.pdf-1,what is the total return if 100000 are invested in applied materials in 2008 and sold in 2011?,18210.0,18210,"divide(100000, const_100), subtract(118.21, const_100), multiply(#0, #1)",118210,other,"[1] comparison of 5 year cumulative total return* among applied materials , inc. , the s&p 500 index and the rdg semiconductor composite index * assumes $ 100 invested on 10/26/08 in stock or 10/31/08 in index , including reinvestment of dividends .
+[2] the applied materials of 10/26/2008 is 100.00 ; the applied materials of 10/25/2009 is 116.07 ; the applied materials of 10/31/2010 is 113.08 ; the applied materials of 10/30/2011 is 118.21 ; the applied materials of 10/28/2012 is 102.77 ; the applied materials of 10/27/2013 is 175.76 ;
+[3] the comparison assumes $ 100 was invested on october 26 , 2008 in applied common stock and in each of the foregoing indices and assumes reinvestment of dividends , if any .
+[4] performance graph the performance graph below shows the five-year cumulative total stockholder return on applied common stock during the period from october 26 , 2008 through october 27 , 2013 .
+[5] during fiscal 2011 , applied 2019s board of directors declared three quarterly cash dividends of $ 0.08 per share each and one quarterly cash dividend of $ 0.07 .","Step 1: Identify the total return for Applied Materials from 10/26/2008 to 10/29/2011.
+From the report, the total return on 10/29/2011 (which is the same day as 10/30/2011 in the report) is 118.21.
+
+Step 2: Calculate the total return percentage.
+The formula to calculate the total return percentage is: ((Final Value / Initial Value) - 1) * 100
+Here, the initial value is $100, and the final value is $118.21.
+So, ((118.21 / 100) - 1) * 100 = 18.21%
+
+Step 3: Calculate the total return for an investment of $100,000.
+Total Return = Initial Investment * Total Return Percentage
+Total Return = 100000 * 1.1821 = 118210
+
+ANSWER: 118210",,
+hybrid@5,AMT/2006/page_104.pdf-2,what portion of the ati 7.25% ( 7.25 % ) notes was paid off during 2006?,-0.18725,-18.7%,"subtract(325.1, 400.0), divide(#0, 400.0)",18.725%,sign_error,"[1] american tower corporation and subsidiaries notes to consolidated financial statements 2014 ( continued ) ati 7.25% ( 7.25 % ) notes 2014during the year ended december 31 , 2006 , the company repurchased in privately negotiated transactions $ 74.9 million principal amount of ati 7.25% ( 7.25 % ) notes for $ 77.3 million in cash .
+[2] as of december 31 , 2006 and 2005 , the company had $ 325.1 million and $ 400.0 million outstanding under the ati 7.25% ( 7.25 % ) notes , respectively .
+[3] 2007 the accreted value of the discount and premium of 3.00% ( 3.00 % ) notes and 7.125% ( 7.125 % ) notes of $ 253907 is 3007 ;
+[4] 2007 the balance as of december 31 2006 of $ 253907 is $ 3543016 ;
+[5] capital lease obligations and notes payable 2014the company 2019s capital lease obligations and notes payable approximated $ 59.8 million and $ 60.4 million as of december 31 , 2006 and 2005 , respectively .","Step 1: Determine the total amount of ATI 7.25% notes outstanding as of December 31, 2006.
+The total amount is $400.0 million (from excerpt [2]).
+
+Step 2: Determine the amount of ATI 7.25% notes repurchased in 2006.
+The amount repurchased is $74.9 million (from excerpt [1]).
+
+Step 3: Calculate the portion of the notes paid off during 2006.
+($74.9 million / $400.0 million) * 100 = 18.725%
+
+ANSWER: 18.725%",,
+hybrid@5,AMT/2006/page_113.pdf-1,in 2004 what was the percent of the change in the employee liability for employee separations,-3813.0,-70.3%,"subtract(665, 2239), subtract(#0, 2239)",-70.32,other,"[1] the employee separations of liability as of january 1 2004 is $ 2239 ; the employee separations of 2004 expense is $ 823 ; the employee separations of 2004 cash payments is $ -2397 ( 2397 ) ; the employee separations of liability as of december 31 2004 is $ 665 ; the employee separations of 2005 expense is $ 84 ; the employee separations of 2005 cash payments is $ -448 ( 448 ) ; the employee separations of liability as of december 31 2005 is $ 301 ; the employee separations of 2006 expense is $ -267 ( 267 ) ; the employee separations of 2006 cash payments is $ -34 ( 34 ) ; the employee separations of liability as of december 31 2006 is $ 0 ;
+[2] the of liability as of january 1 2004 is liability as of january 1 2004 ; the of 2004 expense is 2004 expense ; the of 2004 cash payments is 2004 cash payments ; the of liability as of december 31 2004 is liability as of december 31 2004 ; the of 2005 expense is 2005 expense ; the of 2005 cash payments is 2005 cash payments ; the of liability as of december 31 2005 is liability as of december 31 2005 ; the of 2006 expense is 2006 expense ; the of 2006 cash payments is 2006 cash payments ; the of liability as of december 31 2006 is liability as of december 31 2006 ;
+[3] the total of liability as of january 1 2004 is $ 3689 ; the total of 2004 expense is $ 692 ; the total of 2004 cash payments is $ -3285 ( 3285 ) ; the total of liability as of december 31 2004 is $ 1096 ; the total of 2005 expense is $ 96 ; the total of 2005 cash payments is $ -773 ( 773 ) ; the total of liability as of december 31 2005 is $ 419 ; the total of 2006 expense is $ -277 ( 277 ) ; the total of 2006 cash payments is $ -142 ( 142 ) ; the total of liability as of december 31 2006 is $ 0 ;
+[4] restructuring expense 2014the following table displays activity with respect to the accrued restructuring liability for the years ended december 31 , 2004 , 2005 and 2006 ( in thousands ) : liability as of january 1 , expense payments liability december 31 , expense payments liability december 31 , expense payments liability december 31 .
+[5] the lease terminations and other facility closing costs of liability as of january 1 2004 is 1450 ; the lease terminations and other facility closing costs of 2004 expense is -131 ( 131 ) ; the lease terminations and other facility closing costs of 2004 cash payments is -888 ( 888 ) ; the lease terminations and other facility closing costs of liability as of december 31 2004 is 431 ; the lease terminations and other facility closing costs of 2005 expense is 12 ; the lease terminations and other facility closing costs of 2005 cash payments is -325 ( 325 ) ; the lease terminations and other facility closing costs of liability as of december 31 2005 is 118 ; the lease terminations and other facility closing costs of 2006 expense is -10 ( 10 ) ; the lease terminations and other facility closing costs of 2006 cash payments is -108 ( 108 ) ; the lease terminations and other facility closing costs of liability as of december 31 2006 is 0 ;","Step 1: Identify the employee separations liability as of January 1, 2004.
+The value is $2239.
+
+Step 2: Identify the employee separations liability as of December 31, 2004.
+The value is $665.
+
+Step 3: Calculate the change in the employee separations liability for 2004.
+Change = Liability as of December 31, 2004 - Liability as of January 1, 2004
+Change = $665 - $2239 = -$1574
+
+Step 4: Calculate the percent change.
+Percent change = (Change / Initial Value) * 100
+Percent change = (-1574 / 2239) * 100 ≈ -70.32%
+
+ANSWER: -70.32",,
+hybrid@5,AMT/2008/page_107.pdf-2,in 2006 what was percentage change in the employee separations liabilities,-13636.0,-65.1%,"subtract(7327, 20963)",-65.27%,other,"[1] employee separations the employee separations of liability as of december 31 2005 $ 20963 is liability as of december 31 2005 $ 20963 ; the employee separations of 2006 expense $ 496 is 2006 expense $ 496 ; the employee separations of 2006 cash payments $ -12389 ( 12389 ) is 2006 cash payments $ -12389 ( 12389 ) ; the employee separations of other $ -1743 ( 1743 ) is other $ -1743 ( 1743 ) ; the employee separations of liability as of december 31 2006 $ 7327 is liability as of december 31 2006 $ 7327 ; the employee separations of 2007 expense $ 633 is 2007 expense $ 633 ; the employee separations of 2007 cash payments $ -6110 ( 6110 ) is 2007 cash payments $ -6110 ( 6110 ) ; the employee separations of other $ -304 ( 304 ) is other $ -304 ( 304 ) ; the employee separations of liability as of december 31 2007 $ 1546 is liability as of december 31 2007 $ 1546 ; the employee separations of 2008 expense $ 284 is 2008 expense $ 284 ; the employee separations of 2008 cash payments $ -1901 ( 1901 ) is 2008 cash payments $ -1901 ( 1901 ) ; the employee separations of other $ 71 is other $ 71 ; the employee separations of liability as of december 31 2008 2014 is liability as of december 31 2008 2014 ;
+[2] the following table displays the activity with respect to this accrued liability for the years ended december 31 , 2008 , 2007 and 2006 ( in thousands ) : liability december 31 , expense 2006 cash payments other liability december 31 , expense 2007 cash payments other liability december 31 , expense 2008 cash payments other liability december 31 , employee separations .
+[3] in addition , the company also incurred certain merger related costs for additional employee retention and separation costs incurred during the year ended december 31 , 2006 .
+[4] the following table displays the activity with respect to this accrued liability for the years ended december 31 , 2008 , 2007 and 2006 ( in thousands ) : liability december 31 , expense 2006 cash payments other liability december 31 , expense 2007 cash payments other liability december 31 , expense 2008 cash payments other liability december 31 , employee separations .
+[5] in addition , the company also incurred certain merger related costs for additional employee retention and separation costs incurred during the year ended december 31 , 2006 .","Step 1: Identify the liability for employee separations as of December 31, 2005 and 2006.
+- 2005 liability: $20,963
+- 2006 liability: $7,327
+
+Step 2: Calculate the change in liability.
+- Change in liability = 2006 liability - 2005 liability
+- Change in liability = $7,327 - $20,963 = -$13,636
+
+Step 3: Calculate the percentage change.
+- Percentage change = (Change in liability / 2005 liability) * 100
+- Percentage change = (-$13,636 / $20,963) * 100 = -65.27%
+
+ANSWER: -65.27%",,
+hybrid@5,AMT/2008/page_107.pdf-4,what is the net change in the balance of liability related to employee separations during 2006?,-13636.0,-13636,"subtract(7327, 20963)",13636,sign_error,"[1] employee separations the employee separations of liability as of december 31 2005 $ 20963 is liability as of december 31 2005 $ 20963 ; the employee separations of 2006 expense $ 496 is 2006 expense $ 496 ; the employee separations of 2006 cash payments $ -12389 ( 12389 ) is 2006 cash payments $ -12389 ( 12389 ) ; the employee separations of other $ -1743 ( 1743 ) is other $ -1743 ( 1743 ) ; the employee separations of liability as of december 31 2006 $ 7327 is liability as of december 31 2006 $ 7327 ; the employee separations of 2007 expense $ 633 is 2007 expense $ 633 ; the employee separations of 2007 cash payments $ -6110 ( 6110 ) is 2007 cash payments $ -6110 ( 6110 ) ; the employee separations of other $ -304 ( 304 ) is other $ -304 ( 304 ) ; the employee separations of liability as of december 31 2007 $ 1546 is liability as of december 31 2007 $ 1546 ; the employee separations of 2008 expense $ 284 is 2008 expense $ 284 ; the employee separations of 2008 cash payments $ -1901 ( 1901 ) is 2008 cash payments $ -1901 ( 1901 ) ; the employee separations of other $ 71 is other $ 71 ; the employee separations of liability as of december 31 2008 2014 is liability as of december 31 2008 2014 ;
+[2] the following table displays the activity with respect to this accrued liability for the years ended december 31 , 2008 , 2007 and 2006 ( in thousands ) : liability december 31 , expense 2006 cash payments other liability december 31 , expense 2007 cash payments other liability december 31 , expense 2008 cash payments other liability december 31 , employee separations .
+[3] the following table displays the activity with respect to this accrued liability for the years ended december 31 , 2008 , 2007 and 2006 ( in thousands ) : liability december 31 , expense 2006 cash payments other liability december 31 , expense 2007 cash payments other liability december 31 , expense 2008 cash payments other liability december 31 , employee separations .
+[4] in addition , the company also incurred certain merger related costs for additional employee retention and separation costs incurred during the year ended december 31 , 2006 .
+[5] in addition , the company also incurred certain merger related costs for additional employee retention and separation costs incurred during the year ended december 31 , 2006 .","The liability as of December 31, 2005 is $20,963.
+The liability as of December 31, 2006 is $7,327.
+The net change in the balance of liability related to employee separations during 2006 is $20,963 - $7,327 = $13,636.
+
+ANSWER: 13636",,
+hybrid@5,AMT/2012/page_118.pdf-2,"pursuant to the agreement , on march 30 , 2012 , what was the approximate price for each site the company purchased in thousands",0.18962,189625,"divide(151.7, 800)",189.625,scale_error,"[1] pursuant to the agreement , on march 30 , 2012 , the company purchased 800 communications sites for an aggregate purchase price of $ 151.7 million .
+[2] on june 30 , 2012 , the company purchased the remaining 700 communications sites for an aggregate purchase price of $ 126.3 million , subject to post-closing adjustments .
+[3] on august 31 , 2012 , the company purchased an additional 192 communications sites from vivo for an aggregate purchase price of $ 32.7 million , subject to post-closing adjustments. .
+[4] brazil 2014vivo acquisition 2014on march 30 , 2012 , the company entered into a definitive agreement to purchase up to 1500 towers from vivo s.a .
+[5] the allocation of the purchase price was finalized during the year ended december 31 , 2012 .","Step 1: Identify the total purchase price on March 30, 2012.
+The total purchase price is $151.7 million.
+
+Step 2: Identify the number of sites purchased on March 30, 2012.
+The number of sites purchased is 800.
+
+Step 3: Calculate the price per site.
+Price per site = Total purchase price / Number of sites
+Price per site = $151.7 million / 800 sites
+
+Step 4: Convert the price per site to thousands.
+Price per site in thousands = $151.7 million / 800 sites / 1000
+Price per site in thousands = $151,700,000 / 800 / 1000
+Price per site in thousands = $189.625
+
+ANSWER: 189.625",,
+hybrid@5,AMT/2012/page_144.pdf-2,"what was the total reclassification of oci into income , in millions , during the years ended december 31 , 2012 , 2011 and 2010?",0.7,0.7,"add(0.6, 0.1)",0.8,other,"[1] the company reclassified an aggregate of $ 0.1 million ( net of income tax provisions of $ 0.1 million ) into results of operations during the years ended december 31 , 2011 and 2010 .
+[2] for the year ended december 31 , 2012 , the company reclassified $ 0.6 million into results of operations .
+[3] during the years ended december 31 , 2012 , 2011 and 2010 , the company recorded aggregate net unrealized ( losses ) gains of approximately $ ( 4.8 ) million , $ 1.9 million , and $ 9.5 million , respectively ( net of tax benefits ( provisions ) of approximately $ 0.7 million , $ ( 1.3 ) million , and $ ( 6.0 ) million , respectively ) in accumulated other comprehensive ( loss ) income for the change in fair value of interest rate swaps designated as cash flow hedges .
+[4] the of 2012 is 2012 ; the of 2011 is 2011 ; the of 2010 is 2010 ;
+[5] as of december 31 , 2012 , $ 1.8 million of the amount related to derivatives designated as cash flow hedges and recorded in accumulated other comprehensive ( loss ) income is expected to be reclassified into earnings in the next twelve months .","The reclassification for 2012 is $0.6 million.
+The reclassification for 2011 is $0.1 million.
+The reclassification for 2010 is $0.1 million.
+
+0.6 + 0.1 + 0.1 = 0.8
+
+ANSWER: 0.8",,
+hybrid@5,AMT/2016/page_125.pdf-3,what is the net change in the balance of unrecognized tax benefits during 2015?,-3833.0,-3833,"subtract(28114, 31947)",0,other,"[1] during the years ended december 31 , 2016 , 2015 and 2014 , the statute of limitations on certain unrecognized tax benefits lapsed and certain positions were effectively settled , which resulted in a decrease of $ 3.2 million , $ 3.5 million and $ 5.3 million , respectively , in the liability for uncertain tax benefits , all of which reduced the income tax provision .
+[2] american tower corporation and subsidiaries notes to consolidated financial statements the company expects the unrecognized tax benefits to change over the next 12 months if certain tax matters ultimately settle with the applicable taxing jurisdiction during this timeframe , or if the applicable statute of limitations lapses .
+[3] a reconciliation of the beginning and ending amount of unrecognized tax benefits are as follows for the years ended december 31 , ( in thousands ) : .
+[4] the balance at december 31 of 2016 is $ 107551 ; the balance at december 31 of 2015 is $ 28114 ; the balance at december 31 of 2014 is $ 31947 ;
+[5] the balance at january 1 of 2016 is $ 28114 ; the balance at january 1 of 2015 is $ 31947 ; the balance at january 1 of 2014 is $ 32545 ;","The balance at January 1 of 2015 is $28,114.
+The balance at December 31 of 2015 is $28,114.
+The net change in the balance of unrecognized tax benefits during 2015 is $0.
+
+ANSWER: 0",,
+hybrid@5,AMT/2016/page_49.pdf-1,for the quarter ended march 312015 what was the percentage change in the share price from the highest to the lowest,0.09302,9.3%,"subtract(101.88, 93.21), divide(#0, 93.21)",23.90,other,"[1] 2016 the quarter ended march 31 of high is $ 102.93 ; the quarter ended march 31 of low is $ 83.07 ;
+[2] 2016 the quarter ended march 31 of high is $ 101.88 ; the quarter ended march 31 of low is $ 93.21 ;
+[3] 2016 the quarter ended september 30 of high is 118.26 ; the quarter ended september 30 of low is 107.57 ;
+[4] 2016 the quarter ended june 30 of high is 98.64 ; the quarter ended june 30 of low is 91.99 ;
+[5] 2016 the quarter ended june 30 of high is 113.63 ; the quarter ended june 30 of low is 101.87 ;","The high for March 31 2016 is $102.93; the low for March 31 2016 is $83.07.
+Percentage change = ((high - low) / low) * 100 = ((102.93 - 83.07) / 83.07) * 100 = (19.86 / 83.07) * 100 ≈ 23.90%
+
+ANSWER: 23.90",,
+hybrid@5,ANSS/2012/page_93.pdf-2,what was the percentage change in the royalty fees are reported in cost of goods sold from 2011 to 2012,9.3,10.7%,"subtract(9.3, 8.4), add(#0, 8.4)",10.71,other,"[1] royalty fees are reported in cost of goods sold and were $ 9.3 million , $ 8.4 million and $ 6.8 million for the years ended december 31 , 2012 , 2011 and 2010 , respectively .
+[2] ( in thousands ) the ( in thousands ) of year ended december 31 , 2012 is year ended december 31 , 2012 ; the ( in thousands ) of year ended december 31 , 2011 is year ended december 31 , 2011 ; the ( in thousands ) of year ended december 31 , 2010 is year ended december 31 , 2010 ;
+[3] ( in thousands ) the united states of year ended december 31 , 2012 is $ 265436 ; the united states of year ended december 31 , 2011 is $ 215924 ; the united states of year ended december 31 , 2010 is $ 188649 ;
+[4] ( in thousands ) the canada of year ended december 31 , 2012 is 12384 ; the canada of year ended december 31 , 2011 is 12069 ; the canada of year ended december 31 , 2010 is 9875 ;
+[5] ( in thousands ) the total revenue of year ended december 31 , 2012 is $ 798018 ; the total revenue of year ended december 31 , 2011 is $ 691449 ; the total revenue of year ended december 31 , 2010 is $ 580236 ;","Step 1: Identify the royalty fees for 2011 and 2012.
+- 2011: $8.4 million
+- 2012: $9.3 million
+
+Step 2: Calculate the difference in royalty fees between 2012 and 2011.
+- Difference: $9.3 million - $8.4 million = $0.9 million
+
+Step 3: Calculate the percentage change.
+- Percentage change = (Difference / Original Value) * 100
+- Percentage change = ($0.9 million / $8.4 million) * 100 ≈ 10.71%
+
+ANSWER: 10.71",,
+hybrid@5,AON/2015/page_96.pdf-2,what was the average aggregate intrinsic value of stock options exercised from 2013 to 2015,61.0,79.3,"add(104, 61), add(73, #0), divide(#1, const_2), add(#2, const_3), divide(#3, const_2)",79.33,other,"[1] the aggregate intrinsic value of stock options exercised of 2015 is $ 104 ; the aggregate intrinsic value of stock options exercised of 2014 is $ 61 ; the aggregate intrinsic value of stock options exercised of 2013 is $ 73 ;
+[2] the cash received from the exercise of stock options of 2015 is 40 ; the cash received from the exercise of stock options of 2014 is 38 ; the cash received from the exercise of stock options of 2013 is 61 ;
+[3] the tax benefit realized from the exercise of stock options of 2015 is 36 ; the tax benefit realized from the exercise of stock options of 2014 is 16 ; the tax benefit realized from the exercise of stock options of 2013 is 15 ;
+[4] unamortized deferred compensation expense , which includes both options and rsus , amounted to $ 378 million as of december 31 , 2015 , with a remaining weighted-average amortization period of approximately 2.1 years .
+[5] the of 2015 is 2015 ; the of 2014 is 2014 ; the of 2013 is 2013 ;","To calculate the average aggregate intrinsic value of stock options exercised from 2013 to 2015, we first need to sum the values for each year:
+
+2015: $104
+2014: $61
+2013: $73
+
+Sum = $104 + $61 + $73 = $238
+
+Next, we divide the sum by the number of years (3) to find the average:
+
+Average = $238 / 3 ≈ $79.33
+
+ANSWER: 79.33",,
+hybrid@5,APD/2018/page_121.pdf-2,what was the decrease observed in the total fair value of restricted stock that vested during 2017 and 2018?,-0.46341,46.34%,"subtract(2.2, 4.1), divide(#0, 4.1)",-1.9,other,"[1] the total fair value of restricted stock vested during fiscal years 2018 , 2017 , and 2016 was $ 2.2 , $ 4.1 , and $ 4.3 , respectively .
+[2] restricted stock the vested of shares ( 000 ) is ( 14 ) ; the vested of weighted averagegrant-date fair value is 121.90 ;
+[3] restricted stock the outstanding at 30 september 2018 of shares ( 000 ) is 42 ; the outstanding at 30 september 2018 of weighted averagegrant-date fair value is $ 140.28 ;
+[4] restricted stock the outstanding at 30 september 2017 of shares ( 000 ) is 56 ; the outstanding at 30 september 2017 of weighted averagegrant-date fair value is $ 135.74 ;
+[5] restricted stock the restricted stock of shares ( 000 ) is shares ( 000 ) ; the restricted stock of weighted averagegrant-date fair value is weighted averagegrant-date fair value ;","Step 1: Identify the total fair value of restricted stock vested in 2017.
+The value is $4.1 million.
+
+Step 2: Identify the total fair value of restricted stock vested in 2018.
+The value is $2.2 million.
+
+Step 3: Calculate the decrease from 2017 to 2018.
+$4.1 million - $2.2 million = $1.9 million
+
+ANSWER: -1.9",,
+hybrid@5,AWK/2014/page_121.pdf-2,what was the percentage change in deferred tax assets and regulatory assets from 2013 to 2014,0.01714,1.7%,"subtract(6348, 6241), divide(#0, 6241)",no,no_answer,"[1] the acts effectively make the subsidy payments taxable in tax years beginning after december 31 , 2012 and as a result , the company followed its original accounting for the underfunded status of the other postretirement benefits for the medicare part d adjustment and recorded a reduction in deferred tax assets and an increase in its regulatory assets amounting to $ 6348 and $ 6241 at december 31 , 2014 and 2013 , respectively .
+[2] the company had capital loss carryforwards for federal income tax purposes of $ 3844 at december 31 , 2014 and 2013 .
+[3] balance at january 1 2013 the increases in current period tax positions of $ 180993 is 27229 ;
+[4] balance at january 1 2013 the increases in current period tax positions of $ 180993 is 53818 ;
+[5] balance at january 1 2013 the decreases in prior period measurement of tax positions of $ 180993 is -30275 ( 30275 ) ;","The report does not provide the initial value of deferred tax assets and regulatory assets for 2013 and 2014. Therefore, we cannot calculate the percentage change.
+
+ANSWER: no",,
+hybrid@5,AWK/2017/page_148.pdf-4,what was the percentage change in the weighted average interest rates computed on daily basis from 2016 to 2017,0.58974,,"subtract(1.24, 0.78), divide(#0, 0.78)",46%,other,"[1] the weighted average interest rates computed on daily basis of 2017 is 1.24% ( 1.24 % ) ; the weighted average interest rates computed on daily basis of 2016 is 0.78% ( 0.78 % ) ;
+[2] the weighted average interest rates as of december 31 of 2017 is 1.61% ( 1.61 % ) ; the weighted average interest rates as of december 31 of 2016 is 0.98% ( 0.98 % ) ;
+[3] the average borrowings of 2017 is $ 779 ; the average borrowings of 2016 is $ 850 ;
+[4] the of 2017 is 2017 ; the of 2016 is 2016 ;
+[5] the ratio as of december 31 , 2017 was 0.59 to 1.00 .","1.24% - 0.78% = 0.46%
+ANSWER: 46%",,
+hybrid@5,BLK/2012/page_145.pdf-2,what percent lower is the carrying value than the fair value?,0.09371,9.37%,"divide(5687, 6275), subtract(const_1, #0)",-9.36,sign_error,"[1] long-term borrowings the carrying value and fair value of long-term borrowings estimated using market prices at december 31 , 2012 included the following : ( dollar amounts in millions ) maturity amount unamortized discount carrying value fair value .
+[2] ( dollar amounts in millions ) the 3.50% ( 3.50 % ) notes due 2014 of maturity amount is 1000 ; the 3.50% ( 3.50 % ) notes due 2014 of unamortized discount is 2014 ; the 3.50% ( 3.50 % ) notes due 2014 of carrying value is 1000 ; the 3.50% ( 3.50 % ) notes due 2014 of fair value is 1058 ;
+[3] ( dollar amounts in millions ) the ( dollar amounts in millions ) of maturity amount is maturity amount ; the ( dollar amounts in millions ) of unamortized discount is unamortized discount ; the ( dollar amounts in millions ) of carrying value is carrying value ; the ( dollar amounts in millions ) of fair value is fair value ;
+[4] ( dollar amounts in millions ) the 1.375% ( 1.375 % ) notes due 2015 of maturity amount is 750 ; the 1.375% ( 1.375 % ) notes due 2015 of unamortized discount is 2014 ; the 1.375% ( 1.375 % ) notes due 2015 of carrying value is 750 ; the 1.375% ( 1.375 % ) notes due 2015 of fair value is 762 ;
+[5] ( dollar amounts in millions ) the total long-term borrowings of maturity amount is $ 5700 ; the total long-term borrowings of unamortized discount is $ -13 ( 13 ) ; the total long-term borrowings of carrying value is $ 5687 ; the total long-term borrowings of fair value is $ 6275 ;","To find the percentage lower the carrying value is compared to the fair value, we use the following numbers:
+- Carrying value: $5687 million
+- Fair value: $6275 million
+
+The difference between fair value and carrying value is:
+\[ 6275 - 5687 = 588 \text{ million} \]
+
+To find the percentage, we use the formula:
+\[ \left( \frac{588}{6275} \right) \times 100 \approx 9.36\% \]
+
+ANSWER: -9.36",,
+hybrid@5,BLK/2015/page_124.pdf-2,"what is the value of rent expense and certain office equipment expense under lease agreements , between 2013 and 2015 ? in million $ .",405.0,405,"add(136, 132), add(#0, 137)",137,other,"[1] rent expense and certain office equipment expense under lease agreements amounted to $ 136 million , $ 132 million and $ 137 million in 2015 , 2014 and 2013 , respectively .
+[2] commitments and contingencies operating lease commitments the company leases its primary office spaces under agreements that expire through 2035 .
+[3] at december 31 , 2015 , the company had $ 179 million of various capital commitments to fund sponsored investment funds , including consolidated vies .
+[4] in addition to the capital commitments of $ 179 million , the company had approximately $ 38 million of contingent commitments for certain funds which have investment periods that have expired .
+[5] the company acts as the portfolio manager in a series of derivative transactions and has a maximum potential exposure of $ 17 million between the company and counterparty .","The rent expense and certain office equipment expense under lease agreements for 2015 is $136 million, for 2014 is $132 million, and for 2013 is $137 million.
+
+ANSWER: 136
+ANSWER: 132
+ANSWER: 137",,
+hybrid@5,BLL/2010/page_35.pdf-1,productivity in the plastics business measured by million $ sales per employee was what in 2009?,0.635,.635,"divide(635, 1000)",635,scale_error,"[1] our plastics business employed approximately 1000 people and had sales of $ 635 million in 2009 .
+[2] discontinued operations 2013 plastic packaging , americas in august 2010 , we completed the sale of our plastics packaging business and received gross proceeds of $ 280 million .
+[3] the sale of our plastics packaging business included five u.s .
+[4] ( $ in millions ) the net sales of 2010 is $ 318.5 ; the net sales of 2009 is $ 634.9 ; the net sales of 2008 is $ 735.4 ;
+[5] ( $ in millions ) the gain on sale of business of 2010 is 8.6 ; the gain on sale of business of 2009 is 2212 ; the gain on sale of business of 2008 is 2212 ;","Step 1: Identify the number of employees in the plastics business in 2009.
+The number of employees is 1000.
+
+Step 2: Identify the sales of the plastics business in 2009.
+The sales are $635 million.
+
+Step 3: Calculate the sales per employee.
+$635 million / 1000 employees = $635
+
+ANSWER: 635",,
+hybrid@5,C/2008/page_22.pdf-2,what was the total after-tax gains in millions for the sale so mastercard shares from 2006 to 2007?,445.0,445,"add(367, 78)",754,other,"[1] other items sale of mastercard shares in 2007 , the company recorded a $ 367 million after-tax gain ( $ 581 million pretax ) on the sale of approximately 4.9 million mastercard class b shares that had been received by citigroup as a part of the mastercard initial public offering completed in june 2006 .
+[2] in millions of dollars the total of 2007 pretax total is $ 581 ; the total of 2007 after-tax total is $ 367 ; the total of 2006 pretax total is $ 123 ; the total of 2006 after-tax total is $ 78 ;
+[3] in millions of dollars the in millions of dollars of 2007 pretax total is 2007 pretax total ; the in millions of dollars of 2007 after-tax total is 2007 after-tax total ; the in millions of dollars of 2006 pretax total is 2006 pretax total ; the in millions of dollars of 2006 after-tax total is 2006 after-tax total ;
+[4] in millions of dollars the global cards of 2007 pretax total is $ 466 ; the global cards of 2007 after-tax total is $ 296 ; the global cards of 2006 pretax total is $ 94 ; the global cards of 2006 after-tax total is $ 59 ;
+[5] in millions of dollars the icg of 2007 pretax total is 19 ; the icg of 2007 after-tax total is 12 ; the icg of 2006 pretax total is 2 ; the icg of 2006 after-tax total is 1 ;",ANSWER: 754,,
+hybrid@5,C/2008/page_65.pdf-3,what was the percentage change in total managed consumer loans from 2006 to 2007?,0.15421,15%,"subtract(666.9, 577.8), divide(#0, 577.8)",13.85%,other,"[1] in billions of dollars the total managed ( 3 ) of end of period 2008 is $ 621.6 ; the total managed ( 3 ) of end of period 2007 is $ 666.9 ; the total managed ( 3 ) of end of period 2006 is $ 577.8 ; the total managed ( 3 ) of end of period 2008 is $ 656.2 ; the total managed ( 3 ) of end of period 2007 is $ 618.3 ; the total managed ( 3 ) of 2006 is $ 542.9 ;
+[2] in billions of dollars 2008 2007 2006 2008 2007 2006 on-balance-sheet ( 1 ) $ 515.7 $ 557.8 $ 478.2 $ 548.8 $ 516.4 $ 446.2 securitized receivables ( all in na cards ) 105.9 108.1 99.6 106.9 98.9 96.4 credit card receivables held-for-sale ( 2 ) 2014 1.0 2014 0.5 3.0 0.3 total managed ( 3 ) $ 621.6 $ 666.9 $ 577.8 $ 656.2 $ 618.3 $ 542.9 ( 1 ) total loans and total average loans exclude certain interest and fees on credit cards of approximately $ 3 billion and $ 2 billion , respectively , for 2008 , $ 3 billion and $ 2 billion , respectively , for 2007 , and $ 2 billion and $ 3 billion , respectively , for 2006 , which are included in consumer loans on the consolidated balance sheet .
+[3] on-balance-sheet consumer loans of $ 515.7 billion decreased $ 42.1 billion , or 8% ( 8 % ) , from december 31 , 2007 , primarily driven by a decrease in residential real estate lending in north america consumer banking as well as the impact of foreign currency translation across global cards , consumer banking and gwm .
+[4] for analytical purposes only , the portion of citigroup 2019s allowance for loan losses attributed to the consumer portfolio was $ 22.366 billion at december 31 , 2008 , $ 12.393 billion at december 31 , 2007 and $ 6.006 billion at december 31 , 2006 .
+[5] consumer credit outlook consumer credit losses in 2009 are expected to increase from prior-year levels due to the following : 2022 continued deterioration in the u.s .","To calculate the percentage change in total managed consumer loans from 2006 to 2007, we use the values provided in the report:
+- Total managed consumer loans in 2006: $542.9 billion
+- Total managed consumer loans in 2007: $618.3 billion
+
+The formula for percentage change is:
+\[ \text{Percentage Change} = \left( \frac{\text{New Value} - \text{Old Value}}{\text{Old Value}} \right) \times 100 \]
+
+Plugging in the values:
+\[ \text{Percentage Change} = \left( \frac{618.3 - 542.9}{542.9} \right) \times 100 \]
+\[ \text{Percentage Change} = \left( \frac{75.4}{542.9} \right) \times 100 \]
+\[ \text{Percentage Change} = 0.1385 \times 100 \]
+\[ \text{Percentage Change} = 13.85\% \]
+
+ANSWER: 13.85%",,
+hybrid@5,C/2015/page_96.pdf-2,"what was the difference in billions in hqla from dec . 31 , 2014 to dec . 31 , 2015?",-34.1,-34.1,"subtract(378.5, 412.6)",34.1,sign_error,"[1] in billions of dollars the hqla of dec . 31 2015 is $ 378.5 ; the hqla of sept . 30 2015 is $ 398.9 ; the hqla of dec . 31 2014 is $ 412.6 ;
+[2] in billions of dollars the in billions of dollars of dec . 31 2015 is dec . 31 2015 ; the in billions of dollars of sept . 30 2015 is sept . 30 2015 ; the in billions of dollars of dec . 31 2014 is dec . 31 2014 ;
+[3] in billions of dollars the hqla in excess of net outflows of dec . 31 2015 is $ 42.0 ; the hqla in excess of net outflows of sept . 30 2015 is $ 43.3 ; the hqla in excess of net outflows of dec . 31 2014 is $ 44.0 ;
+[4] in billions of dollars the net outflows of dec . 31 2015 is 336.5 ; the net outflows of sept . 30 2015 is 355.6 ; the net outflows of dec . 31 2014 is 368.6 ;
+[5] in billions of dollars the lcr of dec . 31 2015 is 112% ( 112 % ) ; the lcr of sept . 30 2015 is 112% ( 112 % ) ; the lcr of dec . 31 2014 is 112% ( 112 % ) ;","The HQLA of dec . 31 2014 is $412.6 ; the HQLA of dec . 31 2015 is $378.5 .
+Calculation: $412.6 - $378.5 = $34.1
+
+ANSWER: 34.1",,
+hybrid@5,C/2018/page_176.pdf-2,what was the value of the shares granted,952671768.13,952671768.13,"multiply(12896599, 73.87)",73.87,other,"[1] unvested stock awards the granted ( 1 ) of shares is 12896599 ; the granted ( 1 ) of weighted-average grantdate fairvalue per share is 73.87 ;
+[2] ( 1 ) the weighted-average fair value of the shares granted during 2017 and 2016 was $ 59.12 and $ 37.35 , respectively .
+[3] outstanding ( unvested ) stock awards a summary of the status of unvested stock awards granted as discretionary annual incentive or sign-on and long-term retention awards is presented below : unvested stock awards shares weighted- average a0grant date a0fair value per share .
+[4] unvested stock awards the vested ( 2 ) of shares is -16783587 ( 16783587 ) ; the vested ( 2 ) of weighted-average grantdate fairvalue per share is 49.54 ;
+[5] ( 2 ) the weighted-average fair value of the shares vesting during 2018 was approximately $ 77.65 per share .",ANSWER: 73.87,,
+hybrid@5,CB/2010/page_83.pdf-2,what is the percent change in the fair value financial market instruments as part of the hedging strategy during 2010 compare to 2009?,-0.55319,-55.3%,"subtract(21, 47), divide(#0, 47)",123.81,other,"[1] ace tempest life re owned financial market instruments as part of the hedging strategy with a fair value of $ 21 million and $ 47 million at december 31 , 2010 , and 2009 , respectively .
+[2] during 2010 , the company made various changes to assumptions ( primarily annuitization and lapse ) and methods used to calculate the fair value .
+[3] a third layer of risk management is the hedging strategy which is focused on mitigating long-term economic losses at a portfolio level .
+[4] during 2010 , we recorded realized losses of $ 64 million primarily due to increasing net fair value of reported glb reinsurance liabilities resulting substantially from the impact of falling interest rates .
+[5] year of first payment eligibility the 2010 and prior of percent ofliving benefitaccount values is 1% ( 1 % ) ;","Step 1: Identify the fair value of financial market instruments in 2010 and 2009.
+- 2010 fair value: $47 million
+- 2009 fair value: $21 million
+
+Step 2: Calculate the change in fair value.
+- Change in fair value = 2010 fair value - 2009 fair value
+- Change in fair value = $47 million - $21 million = $26 million
+
+Step 3: Calculate the percent change.
+- Percent change = (Change in fair value / 2009 fair value) * 100
+- Percent change = ($26 million / $21 million) * 100 ≈ 123.81%
+
+ANSWER: 123.81",,
+hybrid@5,CDW/2017/page_38.pdf-2,what was 2016 gross margin percent?,0.17917,18%,"divide(2327.2, 12988.7)",16.79,other,"[1] ( dollars in millions ) the gross profit of years ended december 31 , 2017 is 2449.9 ; the gross profit of years ended december 31 , 2016 is 2327.2 ; the gross profit of years ended december 31 , 2015 is 2115.8 ;
+[2] ( dollars in millions ) the net sales of years ended december 31 , 2017 is $ 15191.5 ; the net sales of years ended december 31 , 2016 is $ 13981.9 ; the net sales of years ended december 31 , 2015 is $ 12988.7 ;
+[3] ( dollars in millions ) the net income of years ended december 31 , 2017 is 523.0 ; the net income of years ended december 31 , 2016 is 424.4 ; the net income of years ended december 31 , 2015 is 403.1 ;
+[4] table of contents in this form 10-k , we discuss non-gaap income before income taxes , non-gaap net income , non-gaap net income per diluted share , ebitda , adjusted ebitda and adjusted ebitda margin , which are non-gaap financial measures .
+[5] ( dollars in millions ) the income from operations of years ended december 31 , 2017 is 866.1 ; the income from operations of years ended december 31 , 2016 is 819.2 ; the income from operations of years ended december 31 , 2015 is 742.0 ;","To calculate the 2016 gross margin percent, we need the gross profit and net sales for 2016. From the report:
+- Gross profit for 2016 is $2327.2 million.
+- Net sales for 2016 is $13981.9 million.
+
+The formula for gross margin percent is:
+\[ \text{Gross Margin Percent} = \left( \frac{\text{Gross Profit}}{\text{Net Sales}} \right) \times 100 \]
+
+Plugging in the values:
+\[ \text{Gross Margin Percent} = \left( \frac{2327.2}{13981.9} \right) \times 100 \approx 16.79\% \]
+
+ANSWER: 16.79",,
+hybrid@5,CE/2016/page_19.pdf-4,what was the percentage change in the the research and development costs from 2014 to 2015,59.5,,"subtract(119, 86), add(#0, 86), divide(#1, const_2)",38.37%,other,"[1] research and development expense was $ 78 million , $ 119 million and $ 86 million for the years ended december 31 , 2016 , 2015 and 2014 , respectively .
+[2] we consider the amounts spent during each of the last three fiscal years on research and development activities to be sufficient to execute our current strategic initiatives .
+[3] research and development our businesses are innovation-oriented and conduct research and development activities to develop new , and optimize existing , production technologies , as well as to develop commercially viable new products and applications .
+[4] the infraserv gmbh & co . gendorf kg of as of december 31 2016 ( in percentages ) is 39 ;
+[5] the infraserv gmbh & co . hoechst kg of as of december 31 2016 ( in percentages ) is 32 ;","Step 1: Identify the research and development costs for 2014 and 2015.
+- 2014 cost: $86 million
+- 2015 cost: $119 million
+
+Step 2: Calculate the difference in costs.
+- Difference: $119 million - $86 million = $33 million
+
+Step 3: Calculate the percentage change.
+- Percentage change: ($33 million / $86 million) * 100 = 38.3723%
+
+ANSWER: 38.37%",,
+hybrid@5,CME/2010/page_69.pdf-1,what was the ratio of the increase in cash in 2009 due to the insurance of debt compared to the reduction of debt instruments,0.00322,3.22,"divide(2.9, 900.1)",322.1%,scale_error,"[1] the increase in cash used in 2009 relative to 2008 was due to new issuances of debt of $ 2.9 billion in 2008 in conjunction with our merger with nymex holdings compared with net debt reductions of $ 900.1 million in debt instruments .
+[2] financing activities the decrease in cash used in 2010 relative to 2009 was attributable to a decrease in commercial paper repayments , net of proceeds , proceeds from our share issuance to bm&fbovespa as well as the termination of the nymex securities lending program in 2009 .
+[3] the following table summarizes our debt outstanding as of december 31 , 2010: .
+[4] ( in millions ) the fixed rate notes due august 2013 interest equal to 5.40% ( 5.40 % ) of par value is 750.0 ;
+[5] as long as we are not in default under the new senior credit facility , we have the option to increase the facility from time to time by an aggregate amount of up to $ 1.8 billion with the consent of the agent and lenders providing the additional funds .","The increase in cash used in 2009 due to new issuances of debt was $2.9 billion. The reduction in debt instruments in 2008 was $900.1 million.
+
+Calculation: ($2.9 billion / $900.1 million) * 100
+
+ANSWER: 322.1%",,
+hybrid@5,CME/2010/page_69.pdf-4,"as of december 31 , 2010 what was the par value of the debt outstanding for the fixed rate notes due february 2014 compared to term loan due 2011",0.56067,3.2,"divide(420.5, 750.0)",1750.0,other,"[1] ( in millions ) the fixed rate notes due february 2014 interest equal to 5.75% ( 5.75 % ) of par value is 750.0 ;
+[2] the following table summarizes our debt outstanding as of december 31 , 2010: .
+[3] ( in millions ) the fixed rate notes due march 2018 interest equal to 4.40% ( 4.40 % ) ( 2 ) of par value is 612.5 ;
+[4] ( in millions ) the fixed rate notes due august 2013 interest equal to 5.40% ( 5.40 % ) of par value is 750.0 ;
+[5] ( in millions ) the term loan due 2011 interest equal to 3-month libor plus 1.00% ( 1.00 % ) ( 1 ) of par value is $ 420.5 ;",ANSWER: 1750.0,,
+hybrid@5,CME/2017/page_40.pdf-3,in 2017 what was the ratio of the the cme group inc . stock perfomamce to the s&p,1.77919,1.8,"divide(370.32, 208.14)",1.46,other,"[1] comparison of 5 year cumulative total return* among cme group inc. , the s&p 500 index , and a peer group 12/12 12/13 12/14 12/15 12/16 cme group inc .
+[2] the cme group inc . of 2013 is $ 164.01 ; the cme group inc . of 2014 is $ 194.06 ; the cme group inc . of 2015 is $ 208.95 ; the cme group inc . of 2016 is $ 279.85 ; the cme group inc . of 2017 is $ 370.32 ;
+[3] the s&p 500 of 2013 is 132.39 ; the s&p 500 of 2014 is 150.51 ; the s&p 500 of 2015 is 152.59 ; the s&p 500 of 2016 is 170.84 ; the s&p 500 of 2017 is 208.14 ;
+[4] an investment of $ 100 ( with reinvestment of all dividends ) is assumed to have been made in our class a common stock , in the peer group and the s&p 500 index on december 31 , 2012 , and its relative performance is tracked through december 31 , 2017 .
+[5] performance graph the following graph and table compares the cumulative five-year total return provided to shareholders on our class a common stock relative to the cumulative total returns of the s&p 500 index and our customized peer group .","Step 1: Find the cumulative total return for CME Group Inc. in 2017.
+The cumulative total return for CME Group Inc. in 2017 is calculated as the ratio of the stock price in 2017 to the stock price in 2012. 
+2017 price: $370.32
+2012 price: $164.01 (assuming the 2012 price is the starting point, as it's not explicitly given but implied by the cumulative return context)
+Cumulative total return for CME Group Inc. = $370.32 / $164.01 = 2.26
+
+Step 2: Find the cumulative total return for the S&P 500 in 2017.
+The cumulative total return for the S&P 500 in 2017 is calculated similarly.
+2017 price: 208.14
+2012 price: 132.39 (assuming the 2012 price is the starting point, as it's not explicitly given but implied by the cumulative return context)
+Cumulative total return for S&P 500 = 208.14 / 132.39 = 1.56
+
+Step 3: Calculate the ratio of CME Group Inc. stock performance to the S&P 500.
+Ratio = Cumulative total return for CME Group Inc. / Cumulative total return for S&P 500 = 2.26 / 1.56 = 1.457
+
+ANSWER: 1.46",,
+hybrid@5,DG/2009/page_77.pdf-1,what is the yearly depreciation rate for land improvements?,5.0,5%,"divide(const_100, 20)",no,no_answer,"[1] the company provides for depreciation and amortization on a straight-line basis over the following estimated useful lives: .
+[2] improvements of leased properties are amortized over the shorter of the life of the applicable lease term or the estimated useful life of the asset .
+[3] landimprovements the landimprovements of 20 is 20 ;
+[4] if a long-lived asset is found to be impaired , the amount recognized for impairment is equal to the difference between the carrying value and the asset 2019s estimated fair value .
+[5] landimprovements the buildings of 20 is 39-40 ;","The report does not provide a specific yearly depreciation rate for land improvements. It only mentions that land improvements are amortized over the shorter of the lease term or the asset's useful life.
+
+ANSWER: no",,
+hybrid@5,DISCA/2011/page_49.pdf-2,"what was the percentage cumulative total shareholder return on discb from september 18 , 2008 to december 31 , 2011?",1.1756,117.56%,"subtract(217.56, const_100), divide(#0, const_100)",189.3,other,"[1] the discb of december 31 2008 is $ 78.53 ; the discb of december 31 2009 is $ 162.82 ; the discb of december 31 2010 is $ 225.95 ; the discb of december 31 2011 is $ 217.56 ;
+[2] stock performance graph the following graph sets forth the cumulative total shareholder return on our series a common stock , series b common stock and series c common stock as compared with the cumulative total return of the companies listed in the standard and poor 2019s 500 stock index ( 201cs&p 500 index 201d ) and a peer group of companies comprised of cbs corporation class b common stock , news corporation class a common stock , scripps network interactive , inc. , time warner , inc. , viacom , inc .
+[3] the graph assumes $ 100 originally invested on september 18 , 2008 , the date upon which our common stock began trading , in each of our series a common stock , series b common stock and series c common stock , the s&p 500 index , and the stock of our peer group companies , including reinvestment of dividends , for the period september 18 , 2008 through december 31 , 2008 and the years ended december 31 , 2009 , 2010 and 2011 .
+[4] the disca of december 31 2008 is $ 102.53 ; the disca of december 31 2009 is $ 222.09 ; the disca of december 31 2010 is $ 301.96 ; the disca of december 31 2011 is $ 296.67 ;
+[5] the disck of december 31 2008 is $ 83.69 ; the disck of december 31 2009 is $ 165.75 ; the disck of december 31 2010 is $ 229.31 ; the disck of december 31 2011 is $ 235.63 ;","To calculate the percentage cumulative total shareholder return on discb from September 18, 2008 to December 31, 2011, we use the following values:
+
+- Initial discb on September 18, 2008: $102.53
+- Final discb on December 31, 2011: $296.67
+
+The formula to calculate the percentage return is:
+
+\[ \text{Percentage Return} = \left( \frac{\text{Final Value} - \text{Initial Value}}{\text{Initial Value}} \right) \times 100 \]
+
+Plugging in the values:
+
+\[ \text{Percentage Return} = \left( \frac{296.67 - 102.53}{102.53} \right) \times 100 \]
+
+\[ \text{Percentage Return} = \left( \frac{194.14}{102.53} \right) \times 100 \]
+
+\[ \text{Percentage Return} = 1.893 \times 100 \]
+
+\[ \text{Percentage Return} = 189.3\% \]
+
+ANSWER: 189.3",,
+hybrid@5,DRE/2007/page_56.pdf-3,what was the average basic net income available for common shareholders from 2005 to 2007,223990.0,223990,"add(217692, 145095), add(309183, #0), divide(#1, const_3)",198976,other,"[1] the basic net income available for common shareholders of 2007 is $ 217692 ; the basic net income available for common shareholders of 2006 is $ 145095 ; the basic net income available for common shareholders of 2005 is $ 309183 ;
+[2] the diluted net income available for common shareholders of 2007 is $ 232091 ; the diluted net income available for common shareholders of 2006 is $ 159333 ; the diluted net income available for common shareholders of 2005 is $ 338832 ;
+[3] net income per common share basic net income per common share is computed by dividing net income available for common shareholders by the weighted average number of common shares outstanding for the period .
+[4] the following table reconciles the components of basic and diluted net income per common share ( in thousands ) : .
+[5] the weighted average number of common shares outstanding of 2007 is 139255 ; the weighted average number of common shares outstanding of 2006 is 134883 ; the weighted average number of common shares outstanding of 2005 is 141508 ;","$ 217692 ; $ 145095 ; $ 309183
+
+(217692 + 145095 + 309183) / 3 = 198976
+
+ANSWER: 198976",,
+hybrid@5,DVN/2014/page_87.pdf-1,"what percentage increase occurred from oct 24 , 2017 to oct 24 , 2018 of senior credit facility maturity?",446.66667,446%,"subtract(164, 30), divide(#0, 30), multiply(#1, const_100)",546.67%,other,"[1] the maturity date for $ 164 million of the senior credit facility is october 24 , 2018 .
+[2] the maturity date for $ 30 million of the senior credit facility is october 24 , 2017 .
+[3] the maturity date for the remaining $ 2.8 billion is october 24 , 2019 .
+[4] the senior credit facility currently provides for an annual facility fee of $ 3.8 million that is payable quarterly in arrears .
+[5] credit lines devon has a $ 3.0 billion syndicated , unsecured revolving line of credit ( the senior credit facility ) .","Steps:
+1. Identify the senior credit facility amounts for October 24, 2017 and 2018.
+2. For October 24, 2017: $30 million.
+3. For October 24, 2018: $164 million + $30 million = $194 million.
+4. Calculate the increase: $194 million - $30 million = $164 million.
+5. Calculate the percentage increase: ($164 million / $30 million) * 100 = 546.67%.
+
+ANSWER: 546.67%",,
+hybrid@5,DVN/2014/page_87.pdf-2,"what was the weighted value of the devon 2019s commercial paper borrowings as of december 31 , 2014 in millions",410.08,410.08,"multiply(932, 0.44)",932,other,"[1] as of december 31 , 2014 , devon 2019s commercial paper borrowings of $ 932 million have a weighted- average borrowing rate of 0.44 percent .
+[2] commercial paper devon has access to $ 3.0 billion of short-term credit under its commercial paper program .
+[3] devon energy corporation and subsidiaries notes to consolidated financial statements 2013 ( continued ) debt maturities as of december 31 , 2014 , excluding premiums and discounts , are as follows ( in millions ) : .
+[4] as of december 31 , 2014 , devon was in compliance with this covenant with a debt-to- capitalization ratio of 20.9 percent .
+[5] this covenant requires devon 2019s ratio of total funded debt to total capitalization , as defined in the credit agreement , to be no greater than 65 percent .",ANSWER: 932,,

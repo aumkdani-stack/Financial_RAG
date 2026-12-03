@@ -1,0 +1,11 @@
+manual_label,count,share
+formula_misread,10,0.25
+wrong_cell_or_year,9,0.225
+label_noise,5,0.125
+unit_or_scale,3,0.075
+sign,3,0.075
+other,3,0.075
+rounding,3,0.075
+arithmetic,2,0.05
+text_misread,1,0.025
+distractor_used,1,0.025
